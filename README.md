@@ -1,10 +1,10 @@
 # The Meridian: Craft
 
-The things people made for use, for show and for God, to walk through in the browser: 1,143 real works in 25 rooms, with labels in English, Japanese and Chinese.
+The things people made for use, for show and for God, to walk through in the browser: 1,154 real works in 25 rooms, with labels in English, Japanese and Chinese.
 
 **Visit: https://chrisouta.github.io/meridian_craft/**
 
-Behind the stepped gable of a brick guild hall lies a vaulted cloister with a herb garden, then a chapel whose windows glow, then an orangery full of sculpture under a glass roof. To the west are the Middle Ages: Byzantine gold, Frankish brooches, ivories, reliquaries, books, the unicorn tapestries, and a cabinet of curiosities. To the east are armour, furniture, porcelain, silver, dress, quilts and musical instruments, among them the oldest piano in the world. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum.
+Behind the stepped gable of a brick guild hall lies a vaulted cloister with a herb garden, then a chapel whose windows glow, then an orangery full of sculpture under a glass roof. To the west are the Middle Ages: Byzantine gold, Frankish brooches, ivories, reliquaries, books, the unicorn tapestries, and a cabinet of curiosities. To the east are armour, furniture, porcelain, silver, dress, quilts and musical instruments, among them the oldest piano in the world. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
 
@@ -24,7 +24,7 @@ Behind the stepped gable of a brick guild hall lies a vaulted cloister with a he
 | Fonts | SIL Open Font License |
 | three.js | MIT |
 
-Seventy-six objects are scans. The other three-dimensional ones, more than 900, were never scanned: a computer worked out their shape from one photograph, so the front is the photograph at its published size, while depth, sides and back are estimated. Their labels say so.
+Seventy-two objects are scans. The other three-dimensional ones, more than 900, were never scanned: a computer worked out their shape from one photograph, so the front is the photograph at its published size, while depth, sides and back are estimated. Their labels say so.
 
 The source and licence of every picture and scan are named in the museum itself, under each work and in the credits.
 The museums named here were not involved in making this site and do not endorse it.
