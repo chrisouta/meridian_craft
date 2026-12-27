@@ -1,10 +1,10 @@
 # The Meridian: Craft
 
-The things people made for use, for show and for God, to walk through in the browser: 1,154 real works in 25 rooms, with labels in English, Japanese and Chinese.
+The things people made for use, for show and for God, to walk through in the browser: 1,170 real works in 25 rooms, with labels in English, Japanese and Chinese.
 
 **Visit: https://chrisouta.github.io/meridian_craft/**
 
-Behind the stepped gable of a brick guild hall lies a vaulted cloister with a herb garden, then a chapel whose windows glow, then an orangery full of sculpture under a glass roof. To the west are the Middle Ages: Byzantine gold, Frankish brooches, ivories, reliquaries, books, the unicorn tapestries, and a cabinet of curiosities. To the east are armour, furniture, porcelain, silver, dress, quilts and musical instruments, among them the oldest piano in the world. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
+Behind the stepped gable of a brick guild hall lies a vaulted cloister with a herb garden, then a chapel whose windows glow, then an orangery full of sculpture under a glass roof. To the west are the Middle Ages: Byzantine gold, Frankish brooches, ivories, reliquaries, books, the unicorn tapestries, and a cabinet of curiosities. To the east are armour, furniture, porcelain, silver, quilts, and three rooms of dress: a wardrobe, a ballroom of gowns from 1750 to 1914, and shoes, hats and fans. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
 
