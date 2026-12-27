@@ -1,0 +1,8 @@
+// Where every tree and plant of the Craft museum stands: [x, y, z, turn, size]. greenery.js plants them, the scene builder makes the trunks solid.
+export const rnd = s => { let a = s * 7919 + 13; return () => (a = (a * 16807) % 2147483647) / 2147483647; };
+export function planting() { const r = rnd(31), oak = [], maple = [], ced = []; for (const s of [-1, 1]) for (const [x, z, k, t] of [[14.5, 77, .9, 0], [21.5, 72.5, 1.0, 1], [33.5, 44, 1.05, 0], [41, 51, 1.1, 1], [34.5, 59, 1.0, 0], [47, 63, 1.15, 0], [36, 73, 1.1, 1], [50, 78, 1.1, 2], [55, 47, 1.1, 0], [61, 32, 1.0, 2]]) [oak, maple, ced][t].push([s * (x + r() * .8), -1.6, z + r() * .8, r() * 6.28, k]);
+  const cz = -3.7, beds = []; for (const a of [-1, 1]) for (const b of [-1, 1]) for (const [x, z, s] of [[3.0, 3.0, .45], [8.6, 3.0, .4], [3.0, 8.2, .4], [8.6, 8.2, .45]]) beds.push([a * x, .02, cz + b * z, r() * 6.28, s]);
+  return [['oak', 'P', oak], ['maple', 'P', maple], ['cedar', 'P', ced], ['shrub', 'P', POTS.P.map(([x, z], i) => [x, -.62, z, i * 1.7, .8])], ['pachira', 'V', POTS.V.map(([x, z], i) => [x, .62, z, i * 1.7, .95])], ['shrub', 'CY', beds.filter((_, i) => i % 2 === 0)], ['fern', 'CY', beds.filter((_, i) => i % 2)], ['maple', 'CY', [[-5.9, 0, cz - 5.6, 1.1, .5], [5.9, 0, cz + 5.4, 3.0, .46]]], ['pachira', 'SC', POTS.SC.map(([x, z], i) => [x, .7, z, i * 1.3, 1.25])]]; }
+export const POTS = { P: [[-19.8, 14.7], [19.8, 14.7], [-29.4, 14.7], [29.4, 14.7]], V: [[-12.1, 21.1], [12.1, 13.7], [-3.2, 13.7]], SC: [[-3.4, -58.6], [3.4, -58.6], [-3.4, -69.2], [3.4, -69.2], [-3.4, -79.4], [3.4, -79.4]] };
+// how thick a trunk is where people walk, for size 1
+export const TRUNK = { oak: .3, cedar: .35, maple: .16 };
